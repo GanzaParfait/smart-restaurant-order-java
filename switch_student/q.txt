@@ -1,0 +1,4 @@
+Implement a vehicle registration system using two classes that extend an abstract vehicle class, for example, BMW and Toyota. Include suitable
+attributes and methods for each class.
+The system should display a menu in a loop until the user chooses to exit.
+It must allow users to save vehicle details to a file and read all registered vehicles from the file. When saving vehicles, ask the user how many vehicles, they want to register.
