@@ -12,6 +12,7 @@ public class BMW extends Vehicle {
     @Override
     public String getBrand() {
         return "BMW";
+        
     }
 
     @Override

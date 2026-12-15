@@ -1,0 +1,3 @@
+BMW|B001|Prince Manzi Elysee|2024|45000.0|X5|true
+Toyota|T001|Jean TUYISHIME|2018|18500.0|Corolla|true
+BMW|B002|Boy'z|2012|20000.0|4 Series|false
